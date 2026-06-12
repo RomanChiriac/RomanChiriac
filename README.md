@@ -1,4 +1,6 @@
-## Hi there 👋
+## ⚠️ My real account is github.com/MooshiMochi
+
+I accidentally linked the wrong github on my CV
 
 <!--
 **RomanChiriac/RomanChiriac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
